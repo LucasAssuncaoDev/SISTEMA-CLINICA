@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1774016760433,
+      "tag": "0000_steady_roland_deschain",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1774016932467,
+      "tag": "0001_rapid_fixer",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1774019149150,
+      "tag": "0002_nice_stellaris",
+      "breakpoints": true
+    }
+  ]
+}
